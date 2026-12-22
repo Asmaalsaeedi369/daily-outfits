@@ -19,3 +19,7 @@ web-build/
 Thumbs.db
 .vscode/
 .idea/
+
+# Turborepo and pnpm
+.turbo/
+*.log
