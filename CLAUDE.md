@@ -30,3 +30,7 @@ A daily outfit app: each morning it suggests one outfit from your clothes, based
 4. Store times in UTC. Store plan dates in the user's city time zone. Temperatures are in °C.
 5. Limits (items, photos a day, thresholds, share expiry) are read from `app_settings`, and enforced in the database.
 6. Clothing photos are private. Use signed URLs. Never log share codes.
+
+## Where the project lives
+
+Keep this folder outside OneDrive (it is at `C:\Users\alsae\dev\Outfits`). OneDrive marks synced files and the Expo dev server then crashes with `EINVAL ... readlink`.

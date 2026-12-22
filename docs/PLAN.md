@@ -95,7 +95,7 @@ Build in this order. Each milestone ends with a **Try it** step and a **Commit**
 
 ### Phase 0: Setup and foundations
 
-- [ ] **M0. Project setup**
+- [x] **M0. Project setup**
   - Create the monorepo with pnpm and Turborepo. Add `apps/mobile` (Expo) and `apps/web` (Next.js).
   - Add TypeScript (strict), ESLint, Prettier, and the `.gitignore` (already done).
   - Add an empty `packages/core` and `packages/ui`.
