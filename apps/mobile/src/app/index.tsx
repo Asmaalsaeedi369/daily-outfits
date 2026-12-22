@@ -1,25 +1,17 @@
-import { StyleSheet, Text, View } from "react-native";
-import { StatusBar } from "expo-status-bar";
-import { APP_NAME } from "@daily-outfits/core";
+import { StyleSheet } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
+import { colors } from "@daily-outfits/core";
+import { DesignSystemScreen } from "@daily-outfits/ui";
 
+// Temporary screen for milestone M1. Real screens replace it in later milestones.
 export default function Home() {
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>{APP_NAME}</Text>
-      <Text style={styles.subtitle}>Milestone M0: project setup</Text>
-      <StatusBar style="auto" />
-    </View>
+    <SafeAreaView style={styles.safeArea}>
+      <DesignSystemScreen />
+    </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    alignItems: "center",
-    justifyContent: "center",
-    padding: 24,
-    backgroundColor: "#FFFFFF",
-  },
-  title: { fontSize: 28, fontWeight: "700", color: "#1F2937" },
-  subtitle: { marginTop: 8, fontSize: 16, color: "#6B7280" },
+  safeArea: { flex: 1, backgroundColor: colors.background },
 });

@@ -1,0 +1,32 @@
+{
+  "app": {
+    "name": "Daily Outfits",
+    "tagline": "One outfit, chosen for you every morning."
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "ar": "العربية"
+  },
+  "demo": {
+    "title": "Design system",
+    "subtitle": "Milestone M1: a temporary screen to check both languages and the shared components.",
+    "buttons": "Buttons",
+    "save": "Save",
+    "cancel": "Cancel",
+    "notAvailable": "Not available",
+    "saving": "Saving",
+    "taps": "Taps: {count}",
+    "fields": "Text fields",
+    "nameLabel": "Item name",
+    "namePlaceholder": "For example: blue shirt",
+    "nameHelper": "A short name helps you find the item later.",
+    "cityLabel": "City",
+    "cityPlaceholder": "For example: Riyadh",
+    "cityError": "Please enter your city.",
+    "emptyState": "Empty state",
+    "emptyTitle": "No clothes yet",
+    "emptyText": "Add your first item to get outfit ideas.",
+    "emptyAction": "Add an item"
+  }
+}

@@ -14,8 +14,9 @@
     "@daily-outfits/core": "workspace:^",
     "@daily-outfits/ui": "workspace:^",
     "next": "16.5.3",
-    "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native-web": "^0.21.2"
   },
   "devDependencies": {
     "@types/node": "^20",

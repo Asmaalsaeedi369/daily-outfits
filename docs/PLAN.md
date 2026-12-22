@@ -103,7 +103,7 @@ Build in this order. Each milestone ends with a **Try it** step and a **Commit**
   - **Try it:** `pnpm dev` starts the phone app (Expo Go) and the website. Both show "Daily Outfits".
   - **Commit:** `chore: set up monorepo with Expo and Next.js`
 
-- [ ] **M1. Languages and design system**
+- [x] **M1. Languages and design system**
   - Add tokens (colours, spacing, sizes) in `packages/core/src/tokens`.
   - Add `en.json` and `ar.json` and a small `t()` helper.
   - Add right-to-left support on phone and web. Add a language switch in a temporary screen.

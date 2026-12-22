@@ -1,0 +1,32 @@
+{
+  "app": {
+    "name": "Daily Outfits",
+    "tagline": "إطلالة واحدة نختارها لك كل صباح."
+  },
+  "language": {
+    "label": "اللغة",
+    "en": "English",
+    "ar": "العربية"
+  },
+  "demo": {
+    "title": "نظام التصميم",
+    "subtitle": "المرحلة M1: شاشة مؤقتة لتجربة اللغتين والمكوّنات المشتركة.",
+    "buttons": "الأزرار",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "notAvailable": "غير متاح",
+    "saving": "جارٍ الحفظ",
+    "taps": "عدد النقرات: {count}",
+    "fields": "حقول النص",
+    "nameLabel": "اسم القطعة",
+    "namePlaceholder": "مثال: قميص أزرق",
+    "nameHelper": "اسم قصير يساعدك على إيجاد القطعة لاحقًا.",
+    "cityLabel": "المدينة",
+    "cityPlaceholder": "مثال: الرياض",
+    "cityError": "الرجاء إدخال مدينتك.",
+    "emptyState": "الحالة الفارغة",
+    "emptyTitle": "لا توجد ملابس بعد",
+    "emptyText": "أضف أول قطعة لتحصل على اقتراحات للإطلالات.",
+    "emptyAction": "إضافة قطعة"
+  }
+}

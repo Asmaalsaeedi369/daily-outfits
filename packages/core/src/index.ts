@@ -1,3 +1,5 @@
-// Shared rules, types, validation and text for Daily Outfits.
-// Milestone M0: only the app name exists. Real code arrives in M1 and M2.
+// Shared rules, types, validation and text for Daily Outfits. No UI code here.
 export const APP_NAME = "Daily Outfits";
+
+export * from "./i18n";
+export * from "./tokens";
